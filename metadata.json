@@ -1,0 +1,6 @@
+{
+  "name": "Vice World 3D — Ochiq Dunyo GTA",
+  "description": "Vice City uslubidagi 3D ochiq dunyo o'yini: mashhur shaharlar, zamonaviy avtomobillar, poyezdlar, kemalar, samolyotlar, o'rgimchak to'ri, missiyalar va do'stlar bilan multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
